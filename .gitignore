@@ -1,0 +1,22 @@
+# Terraform state and secrets
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+crash.log
+
+# Kubernetes credentials
+kubeconfig
+*.kubeconfig
+config
+
+# Keys and env files
+*.pem
+*.key
+id_*
+.env
+
+# OS and editor junk
+.DS_Store
+*.swp
